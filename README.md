@@ -79,3 +79,8 @@ keep `OPENAI_API_KEY` set as well or deselect Answer Relevancy.
 ```bash
 pytest
 ```
+
+## Screenshot of the application
+1:
+<img width="1280" height="729" alt="WhatsApp Image 2026-06-08 at 2 24 41 PM" src="https://github.com/user-attachments/assets/84959940-f4df-49e8-8bb2-6234a9832bdb" />
+
